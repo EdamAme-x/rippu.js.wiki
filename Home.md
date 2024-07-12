@@ -23,3 +23,6 @@ OR
 ```
 
 `./loading.tsx` is path which put component file.
+
+## Components
+coming soon...
