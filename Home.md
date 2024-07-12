@@ -19,10 +19,10 @@ OR
 
 ```bash
 ~ rippu add loading ./loading.tsx
-~ rippu add loading ./loading.jsx
+~ rippu ad logger ./components/my-logger.tsx
 ```
 
-`./loading.tsx` is path which put component file.
+`./loading.tsx` is a path which put a component file.
 
 ## Components
 coming soon...
