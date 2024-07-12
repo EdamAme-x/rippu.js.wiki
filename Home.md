@@ -6,7 +6,11 @@ Requests should be sent to **issues**.
   
 
 ## How to use
-No config.
+No config.  
+
+```bash
+~ install react ink
+```
 
 ```bash
 npx rippu add loading
