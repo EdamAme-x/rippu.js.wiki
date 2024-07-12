@@ -12,7 +12,8 @@ No config.
 {pkgmgr} install react ink
 ```
 
-{pkgmgr} is npm, pnpm, yarn, or bun. (if you using deno, you can rewrite `npm:react/npm:ink`)
+{pkgmgr} is npm, pnpm, yarn, or bun. (if you are using deno, you can rewrite `npm:react,npm:ink`)  
+(if it occurs types error, you can install `@types/react,@types/ink`)
 
 ```bash
 npx rippu add loading
