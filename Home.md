@@ -8,6 +8,12 @@ Requests should be sent to **issues**.
 ## How to use
 No config.  
 
+Init ink app.
+```bash
+{pkgmgr} create-ink-app my-app
+deno run -Ar npm:create-ink-app my-app
+```
+
 ```bash
 {pkgmgr} install react ink
 ```
