@@ -9,8 +9,10 @@ Requests should be sent to **issues**.
 No config.  
 
 ```bash
-~ install react ink
+{pkgmgr} install react ink
 ```
+
+{pkgmgr} is npm, pnpm, yarn, or bun. (if you using deno, you can rewrite `npm:react/npm:ink`)
 
 ```bash
 npx rippu add loading
