@@ -24,7 +24,7 @@ OR
 ```
 
 `./loading.tsx` is a path which put a component file.  
-If you mark path at`./loading.jsx`, switch to jsx syntax.
+If you mark path at `./loading.jsx`, switch to jsx syntax.
 
 ## Components
 coming soon...
