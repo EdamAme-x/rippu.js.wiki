@@ -23,7 +23,7 @@ OR
 ~ rippu ad logger ./components/my-logger.tsx
 ```
 
-`./loading.tsx` is a path which put a component file.
+`./loading.tsx` is a path which put a component file.  
 If you mark path at`./loading.jsx`, switch to jsx syntax.
 
 ## Components
