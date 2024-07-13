@@ -40,4 +40,7 @@ OR
 If you mark path at `./loading.jsx`, switch to jsx syntax.
 
 ## Components
+
+See [https://github.com/EdamAme-x/rippu.js/tree/main/components](https://github.com/EdamAme-x/rippu.js/tree/main/components)
+
 coming soon...
